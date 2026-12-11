@@ -46,7 +46,7 @@ New Era University
 
 - **GitHub:** [shandeleon09-dot](https://github.com/shandeleon09-dot)
 - **Email:** [shandeleon09@gmail.com](mailto:shandeleon09@gmail.com)
-- **Indeed:** [View my Indeed Profile](YOUR_PUBLIC_INDEED_PROFILE_URL)
+- **LinkedIn:** [Shan Michael M. De Leon](https://www.linkedin.com/in/shan-michael-m-de-leon-962865401/)
 
 ---
 
